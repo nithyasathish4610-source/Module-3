@@ -13,8 +13,19 @@ To write a Python program to check whether the string `"google"` is a **palindro
 
 ## 🧾 Program
 
-Add code here
+a = "google"
+b = ""
+
+for i in range(len(a) - 1, -1, -1):
+    b = b + a[i]
+
+if a == b:
+    print("Palindrome")
+else:
+    print("Not a Palindrome")
 
 ## Output
+<img width="1132" height="297" alt="image" src="https://github.com/user-attachments/assets/45fadc7c-3f2d-45da-b5b6-7ae26cf9717b" />
 
 ## Result
+The Python program was executed successfully. The string "google" was reversed manually using a for loop and compared with the original string. Since both strings are not equal, the output is "Not a Palindrome".
